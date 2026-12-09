@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Reports and snapshots the tools write
+*_log.txt
+camera_check/
+slow_camera/
+
+# Local settings and recordings
+swingreplay_config.json
+recordings/
+*.mp4
+*.avi
+
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store
